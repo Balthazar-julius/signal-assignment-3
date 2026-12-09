@@ -1,0 +1,17 @@
+# Signals assignment 3: Andromeda-Bohr-Pauli Zone
+
+Group project for 22051.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `synthesizer_jannick.ipynb` | the ship's radio: tuning in, the music, and tuning away again |
+
+The idea is that everyone adds their own notebook here, and we join the pieces
+once they are all in, rather than anyone editing anyone else's code.
+
+Nothing writes to disk. Run the cells and the players let you hear each step.
+`scene()` returns the samples for whoever assembles the final track.
+
+Needs numpy, scipy and matplotlib.
