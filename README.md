@@ -7,6 +7,7 @@ Group project for 22051.
 | File | What it is |
 |---|---|
 | `synthesizer_jannick.ipynb` | the ship's radio: tuning in, the music, and tuning away again |
+| `moon_dropout_oscar.ipynb`  | The mooons degradation of the radio |
 
 The idea is that everyone adds their own notebook here, and we join the pieces
 once they are all in, rather than anyone editing anyone else's code.
