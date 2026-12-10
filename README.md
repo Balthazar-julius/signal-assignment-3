@@ -6,6 +6,7 @@ Group project for 22051.
 
 | File | What it is |
 |---|---|
+| `main.ipynb` | joins all the parts into the final track and writes `final_track.wav` |
 | `synthesizer_jannick.ipynb` | the ship's radio: tuning in, the music, and tuning away again |
 | `moon_dropout_oscar.ipynb`  | The mooons degradation of the radio |
 
